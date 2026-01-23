@@ -19,9 +19,9 @@ Data_Analysis/
 │
 
 
-├── data.ipynb # Jupyter Notebook containing the complete data analysis
+├── data.ipynb #Jupyter Notebook containing the complete data analysis
 
-└── README.md  # Project documentation
+└── README.md  #Project documentation
 
 
 
