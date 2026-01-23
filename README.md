@@ -16,7 +16,10 @@ It is designed for learning and demonstrating core data analysis concepts using 
 
 Data_Analysis/
 │
+
+
 ├── data.ipynb # Jupyter Notebook containing the complete data analysis
+
 └── README.md  # Project documentation
 
 
